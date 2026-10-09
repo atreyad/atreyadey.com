@@ -47,7 +47,9 @@ const personSchema = {
         {profile.role},
         <a href={profile.affiliations[0].url}>Cambridge Judge Business School</a>
       </p>
-      <p class="hero-statement" set:html={profile.bio} />
+      <div class="hero-statement">
+        {profile.bio.map((para) => <p set:html={para} />)}
+      </div>
       <p class="hero-interests">
         <span class="hero-interests-label">Research interests:</span>
         {profile.researchInterests.join(' · ')}
@@ -157,6 +159,14 @@ const personSchema = {
   .hero-statement {
     max-width: 40rem;
     margin: 0 0 1.5rem;
+  }
+
+  .hero-statement p {
+    margin: 0 0 0.85rem;
+  }
+
+  .hero-statement p:last-child {
+    margin-bottom: 0;
   }
 
   .hero-interests {
