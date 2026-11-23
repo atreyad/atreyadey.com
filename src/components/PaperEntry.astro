@@ -67,19 +67,19 @@ const coauthors = authors.filter((a: any) => a.name !== 'Atreya Dey');
   </div>
   {
     entry.data.image && (
-      <a
-        class="paper-figure"
-        href={`/research/${entry.id}/`}
-        aria-hidden="true"
-        tabindex="-1"
-      >
-        <Image
-          src={entry.data.image}
-          alt=""
-          width={640}
-          loading="lazy"
-        />
-      </a>
+      <figure class="paper-figure">
+        <a href={`/research/${entry.id}/`} aria-hidden="true" tabindex="-1">
+          <Image
+            src={entry.data.image}
+            alt=""
+            width={640}
+            loading="lazy"
+          />
+        </a>
+        {entry.data.imageCaption && (
+          <figcaption>{entry.data.imageCaption}</figcaption>
+        )}
+      </figure>
     )
   }
 </article>
@@ -108,6 +108,18 @@ const coauthors = authors.filter((a: any) => a.name !== 'Atreya Dey');
   .paper-figure {
     display: block;
     min-width: 0;
+    margin: 0;
+  }
+
+  .paper-figure a {
+    display: block;
+  }
+
+  .paper-figure figcaption {
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: var(--muted);
+    margin-top: 0.5rem;
   }
 
   .paper-figure img {
