@@ -7,6 +7,9 @@ authors:
   - name: Luca Taschini
     affiliation: London School of Economics
 status: Working paper
+journalStatus:
+  stage: Revise and Resubmit
+  journal: Review of Asset Pricing Studies
 version: "Last revised: May 2026"
 order: 2
 tags:

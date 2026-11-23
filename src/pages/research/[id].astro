@@ -70,6 +70,14 @@ const scholarlySchema = {
         }
       </p>
       <p class="meta">{status}{version && ` · ${version}`}</p>
+      {
+        entry.data.journalStatus && (
+          <p class="journal-status">
+            {entry.data.journalStatus.stage} at{' '}
+            <em>{entry.data.journalStatus.journal}</em>
+          </p>
+        )
+      }
       {awards.map((award) => <p class="award">{award}</p>)}
       <PaperLinks entry={entry} />
     </header>

@@ -38,9 +38,9 @@ awards:
     Best PhD Paper Award, Global Research Alliance for Sustainable Finance and
     Investment 2025 (for an earlier version)
 presentations:
-  - NBER Climate Finance Conference, Cambridge MA, October 2026 (upcoming)
-  - FMA Annual Meeting, Tampa, October 2026 (upcoming)
-  - Cambridge Judge Business School seminar, October 2026 (upcoming)
+  - NBER Climate Finance Conference, Cambridge MA, October 2026
+  - FMA Annual Meeting, Tampa, October 2026
+  - Cambridge Judge Business School seminar, October 2026
   - 3rd Modern Finance Conference, Kraków, September 2026
   - Aarhus Finance Forum, August 2026
   - International Symposium on Climate, Finance, and Sustainability, Paris, June 2026

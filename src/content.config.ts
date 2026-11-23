@@ -22,6 +22,11 @@ const research = defineCollection({
     status: z.string(),
     // Free-text version note shown next to the status, e.g. "Draft: July 2026"
     version: z.string().optional(),
+    // Journal stage shown on its own highlighted line under the status,
+    // e.g. stage: "Revise and Resubmit", journal: "Review of Asset Pricing Studies"
+    journalStatus: z
+      .object({ stage: z.string(), journal: z.string() })
+      .optional(),
     // Lower numbers appear first within their section
     order: z.number().default(99),
     // Set false to hide from the homepage "Selected research" list

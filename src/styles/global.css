@@ -253,6 +253,14 @@ details.abstract p {
 }
 
 /* Award line */
+/* Journal status line under a paper's meta, e.g. "Revise and Resubmit at ..." */
+.journal-status {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin: 0.35rem 0 0;
+}
+
 .award {
   font-size: 0.9rem;
   color: var(--text);

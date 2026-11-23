@@ -45,6 +45,14 @@ const coauthors = authors.filter((a: any) => a.name !== 'Atreya Dey');
       }
       {status}{version && ` · ${version}`}
     </p>
+    {
+      entry.data.journalStatus && (
+        <p class="journal-status">
+          {entry.data.journalStatus.stage} at{' '}
+          <em>{entry.data.journalStatus.journal}</em>
+        </p>
+      )
+    }
     <p class="summary">{summary}</p>
     {awards.map((award: string) => <p class="award">{award}</p>)}
     <PaperLinks entry={entry} detailsLink={true} />
