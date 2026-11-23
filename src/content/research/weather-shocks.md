@@ -19,23 +19,22 @@ summary: >-
   How do U.S. equities respond to abnormal temperature variability — a
   localized, transitory weather shock with real consequences for firms?
   Sorting firms each month by realized exposure in their operating states,
-  low-exposure firms outperform high-exposure firms by 4.8% annually. The
+  low-exposure firms outperform high-exposure firms by 4.3% annually. The
   evidence supports a cash-flow channel that investors find difficult to
   infer: analyst disagreement rises and earnings surprises are more negative
   among high-exposure firms.
 abstract: >-
-  We study how US equities respond to abnormal temperature variability — a
-  localized and transitory shock with significant firm-level consequences.
-  Sorting US firms each month by realized exposure in their operating states,
-  we find that low-exposure firms have contemporaneously greater returns than
-  high-exposure firms, with a return differential of 4.8% annually.
-  Firm-level evidence supports a cash-flow channel, as elevated variability
-  reduces revenues and profits. Consistent with these operating consequences,
-  household spending falls in affected consumer-facing sectors, and workers
-  supply fewer hours. These shocks attract attention as they occur, yet their
-  cash-flow implications are difficult for investors to infer. Analyst
-  disagreement rises and earnings surprises are more negative among
-  high-exposure firms.
+  Firms exposed to lower abnormal temperature variability outperform
+  high-exposure firms, generating an annualized return spread of 4.3%. Returns
+  adjust primarily as shocks materialize, but realized variability also
+  modestly predicts returns one month ahead. The evidence points to a
+  cash-flow channel, as elevated variability is associated with lower firm
+  revenues and profits, reduced household spending, and fewer hours worked.
+  These transitory shocks are associated with greater analyst disagreement and
+  larger subsequent forecast errors, implying that the cash-flow consequences
+  are difficult to price as they occur. These findings are consistent with a
+  mechanism where uncertainty delays investors' assessment of cash flow
+  effects.
 links:
   ssrn: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4023755
 awards:
@@ -51,15 +50,16 @@ presentations:
   - Institute for Quantitative Investment Research
   - European Economic Association
   - Frontiers of Factor Investing
-image: ../../assets/longshort-returns.png
+image: ../../assets/longshort-timing.png
 imageAlt: >-
-  Line chart of cumulative abnormal returns from 1993 to 2020 for long-short
-  portfolios sorted on abnormal temperature variability. Both the quintile
-  and quartile sorts climb steadily to roughly 125 log points by the late
-  2010s.
+  Line chart of cumulative long-short return spreads from 1993 to 2019 for
+  portfolios sorted on abnormal temperature variability. The same-month sort
+  climbs to roughly 100 percentage points; the one-month lag reaches about
+  85, the two-month lag about 50, and the one-month lead about 35.
 imageCaption: >-
-  Cumulative abnormal returns of long-short portfolios sorted on exposure to
-  abnormal temperature variability, 1993–2020.
+  Cumulative return spreads (low minus high exposure) of long-short
+  portfolios sorted on same-month, lagged, and future abnormal temperature
+  variability, 1993–2019.
 ---
 
 Average warming is only part of how climate change touches the economy:
