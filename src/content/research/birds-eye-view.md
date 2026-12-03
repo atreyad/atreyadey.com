@@ -3,7 +3,7 @@ title: "A bird's-eye view: firm costs and the limits of habitat protection"
 authors:
   - name: Atreya Dey
 status: Working paper
-version: "Job market paper · Draft: October 2026"
+version: "Job market paper · Draft: December 3, 2026"
 order: 1
 tags:
   - Biodiversity
@@ -17,21 +17,23 @@ summary: >-
   partly reverses the damage, and corporate disclosures and biodiversity
   ratings reveal little about which firms are exposed.
 abstract: >-
-  The U.S. Endangered Species Act protects the habitats of threatened species
-  by designating spatially explicit areas that restrict the operations of
-  nearby firms. Using geographic designations under the Act, I show that these
-  protections are associated with greater operating costs and lower
-  profitability for firms with facilities only within a few kilometers of the
-  area. However, I provide causal evidence that these facilities reduce bird
-  populations—a proxy for local ecology—over a much wider area, with effects
-  detected up to 18 km away. Protections do not undo the damage, as bird
-  populations near designated habitat recover only partially. Costs rise with
-  the concentration of polluting activity near protected habitat and coincide
-  with greater regulatory scrutiny, increased employment, and reductions in
-  the most toxic pollutants. In addition, voluntary disclosures and
-  biodiversity ratings provide little information about this exposure,
-  limiting the scope for market-based incentives to reduce ecological harm.
-links: {}
+  Conservation policies aimed at restoring local species impose costs on firms
+  but only partly address the broader ecological harm their activities cause.
+  Following critical-habitat designations under the U.S. Endangered Species
+  Act, firms with polluting facilities within 3 km of habitats incur
+  additional operating costs equivalent to 1.5 percent of sales, with
+  operating margins falling similarly. Higher costs coincide with tighter
+  permit requirements, increased staffing, and unfinished inventories,
+  consistent with firms absorbing the costs of recurring operational
+  frictions. These localized constraints—and the modest ecological recovery
+  that follows designation—contrast starkly with firms' broader ecological
+  damage, as facilities reduce bird populations by 9% up to 18 km away. Using
+  these estimates, I show that the net welfare benefit of protection is
+  sensitive to the weight placed on animal welfare. Finally, firm disclosures
+  are an imperfect complement to regulation, as nearly half of exposed firms
+  report no operations near biodiversity-sensitive areas.
+links:
+  paper: /papers/Dey_JMP.pdf
 awards:
   - Best Paper Award, 3rd Modern Finance Conference, Kraków 2026
   - >-
@@ -65,9 +67,6 @@ imageCaption: >-
   Service habitat; orange areas and lines are National Marine Fisheries Service
   habitat for salmon, steelhead, eulachon, and sturgeon. Figure 2 of the paper.
 ---
-
-The current draft is available on request — please
-[email me](mailto:a.dey@jbs.cam.ac.uk).
 
 The U.S. Endangered Species Act protects threatened species by designating
 critical habitat: mapped areas whose protections reach private firms through
