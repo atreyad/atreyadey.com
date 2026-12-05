@@ -3,7 +3,7 @@ title: "A bird's-eye view: firm costs and the limits of habitat protection"
 authors:
   - name: Atreya Dey
 status: Working paper
-version: "Job market paper · Draft: December 3, 2026"
+version: "Job market paper · Draft: December 5, 2026"
 order: 1
 tags:
   - Biodiversity
@@ -17,9 +17,8 @@ summary: >-
   partly reverses the damage, and corporate disclosures and biodiversity
   ratings reveal little about which firms are exposed.
 abstract: >-
-  Conservation policies aimed at restoring local species impose costs on firms
-  but only partly address the broader ecological harm their activities cause.
-  Following critical-habitat designations under the U.S. Endangered Species
+  Which firms bear the cost of protecting nature, and does that protection
+  address the ecological harm they cause? Following critical-habitat designations under the U.S. Endangered Species
   Act, firms with polluting facilities within 3 km of habitats incur
   additional operating costs equivalent to 1.5 percent of sales, with
   operating margins falling similarly. Higher costs coincide with tighter
@@ -29,7 +28,7 @@ abstract: >-
   that follows designation—contrast starkly with firms' broader ecological
   damage, as facilities reduce bird populations by 9% up to 18 km away. Using
   these estimates, I show that the net welfare benefit of protection is
-  sensitive to the weight placed on animal welfare. Finally, firm disclosures
+  highly sensitive to the weight placed on animal welfare. Finally, firm disclosures
   are an imperfect complement to regulation, as nearly half of exposed firms
   report no operations near biodiversity-sensitive areas.
 links:
